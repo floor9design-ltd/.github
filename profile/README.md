@@ -54,10 +54,9 @@ with developers to turn those decisions into code, tests and releases.
 [![Latest Version](https://img.shields.io/github/v/release/floor9design-ltd/json-api-formatter?include_prereleases&style=plastic)](https://github.com/floor9design-ltd/json-api-formatter/releases)
 [![Packagist](https://img.shields.io/packagist/v/floor9design/json-api-formatter?style=plastic)](https://packagist.org/packages/floor9design/json-api-formatter)
 [![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=plastic)](LICENCE.md)
-
-[![Build Status](https://img.shields.io/codecov/c/github/floor9design-ltd/json-api-formatter?style=plastic)](https://codecov.io/gh/floor9design-ltd/json-api-formatter)
-
+[![Code Coverage](https://img.shields.io/codecov/c/github/floor9design-ltd/json-api-formatter?style=plastic)](https://codecov.io/gh/floor9design-ltd/json-api-formatter)
 [![Packagist Downloads](https://img.shields.io/packagist/dt/floor9design/json-api-formatter?style=plastic)](https://packagist.org/packages/floor9design/json-api-formatter)
+
 
 
 ### Character Humaniser
@@ -68,9 +67,6 @@ with developers to turn those decisions into code, tests and releases.
 [![Latest Version](https://img.shields.io/github/v/release/floor9design-ltd/character-humaniser?include_prereleases&style=plastic)](https://github.com/floor9design-ltd/character-humaniser/releases)
 [![Packagist](https://img.shields.io/packagist/v/floor9design/character-humaniser?style=plastic)](https://packagist.org/packages/floor9design/character-humaniser)
 [![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=plastic)](LICENCE.md)
-
-[![Build Status](https://img.shields.io/travis/com/floor9design-ltd/character-humaniser?style=plastic)](https://travis-ci.com/github/floor9design-ltd/character-humaniser)
 [![Code Coverage](https://img.shields.io/codecov/c/github/floor9design-ltd/character-humaniser?style=plastic)](https://codecov.io/gh/floor9design-ltd/character-humaniser)
-
 [![Packagist Downloads](https://img.shields.io/packagist/dt/floor9design/character-humaniser?style=plastic)](https://packagist.org/packages/floor9design/character-humaniser)
 
